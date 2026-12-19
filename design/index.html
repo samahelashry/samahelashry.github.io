@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samah Elashry | Design Portfolio · Flyers, Invitations, Social Media, Dashboards</title>
+<meta name="description" content="Design portfolio of Samah Elashry: flyers, invitations, social media posts, dashboards and web interfaces in French, Arabic and English.">
+<meta property="og:title" content="Samah Elashry · Design Portfolio">
+<meta property="og:description" content="Flyers, invitations, social media posts, dashboards and web interfaces in French, Arabic and English.">
+<meta property="og:image" content="https://samahelashry.github.io/design/img/og-cover.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --paper: #F6F1EA; --surface: #FFFFFF; --sunk: #EFE8DE; --ink: #1E2230; --muted: #6B6F7B; --line: #E4DBCF;
+  --accent: #B9573A; --accent-strong: #9A4329; --accent-soft: #F5E1D6; --on-accent: #FFFFFF;
+  --shadow: 0 1px 2px rgba(40, 30, 20, .06), 0 18px 40px -22px rgba(60, 40, 20, .35);
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --radius: 18px;
+}
+:root[data-theme="dark"] {
+  --paper: #14161B; --surface: #1C1F26; --sunk: #22252D; --ink: #EFEAE3; --muted: #A7A29A; --line: #2E3139;
+  --accent: #E89573; --accent-strong: #F2AE90; --accent-soft: #3A2A24; --on-accent: #1A1310;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 18px 40px -22px rgba(0, 0, 0, .7);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; -webkit-font-smoothing: antialiased; transition: background .3s, color .3s; }
+.wrap { max-width: 1180px; margin-inline: auto; padding-inline: max(20px, env(safe-area-inset-left)); }
+a { color: var(--accent); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.eyebrow { font-family: var(--font-mono); font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; gap: 22px; min-height: 66px; }
+.brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); font-weight: 600; }
+.brand-mark { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); font-family: var(--font-display); font-size: 1.05rem; }
+.brand small { display: block; font-family: var(--font-mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.nav { display: flex; gap: 24px; margin-left: auto; }
+.nav a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; }
+.nav a:hover { color: var(--ink); }
+.toggles { display: flex; gap: 8px; align-items: center; }
+.lang { display: inline-flex; padding: 3px; gap: 2px; border-radius: 999px; background: var(--sunk); border: 1px solid var(--line); }
+.lang button { font: 500 .8rem/1 var(--font-mono); letter-spacing: .04em; border: 0; border-radius: 999px; padding: 7px 12px; cursor: pointer; background: transparent; color: var(--muted); }
+.lang button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .1); }
+.theme { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--sunk); color: var(--ink); cursor: pointer; display: grid; place-items: center; }
+.theme svg { width: 17px; height: 17px; }
+@media (max-width: 780px) { .nav { display: none; } .toggles { margin-left: auto; } }
+
+/* Hero */
+.hero { padding-block: 72px 64px; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -140px; top: -160px; border-radius: 50%; background: radial-gradient(circle, var(--accent-soft), transparent 68%); z-index: -1; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.hero-copy { display: flex; flex-direction: column; gap: 22px; }
+.hero h1 { font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4.25rem); line-height: 1.04; letter-spacing: -.01em; }
+.hero h1 .hl { font-style: italic; color: var(--accent); }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 54ch; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font: 600 .95rem/1 var(--font-body); padding: 15px 22px; border-radius: 12px; border: 1px solid transparent; cursor: pointer; transition: transform .2s, background .2s, border-color .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--ink); color: var(--paper); }
+.btn-ghost { border-color: var(--line); color: var(--ink); background: var(--surface); }
+.btn svg { width: 17px; height: 17px; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.stat { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .03em; padding: 8px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.stat b { color: var(--ink); font-weight: 500; }
+
+.stack { position: relative; height: 470px; }
+.stack figure { position: absolute; margin: 0; border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); background: var(--surface); animation: float 7s ease-in-out infinite; will-change: transform; }
+.stack img { display: block; width: 100%; height: auto; }
+.stack .s1 { width: 54%; left: 2%; top: 6%; --r: -6deg; animation-delay: -1s; }
+.stack .s2 { width: 54%; right: 0; top: 2%; --r: 5deg; animation-delay: -3.5s; z-index: 2; }
+.stack .s3 { width: 58%; left: 22%; bottom: -4%; --r: -1deg; animation-delay: -5s; z-index: 3; }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(var(--r)); } 50% { transform: translateY(-12px) rotate(var(--r)); } }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .stack { height: 380px; max-width: 520px; } }
+
+/* Work */
+.section { padding-block: 72px; }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 30px; }
+.section-head h2 { font-size: clamp(2rem, 1.4rem + 2vw, 2.9rem); line-height: 1.08; margin-top: 8px; }
+.note { color: var(--muted); font-size: .92rem; max-width: 40ch; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+.filters button { font: 600 .9rem/1 var(--font-body); padding: 11px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; display: inline-flex; gap: 8px; align-items: center; transition: background .2s, color .2s, border-color .2s; }
+.filters button span { font-family: var(--font-mono); font-size: .75rem; color: var(--muted); }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.filters button[aria-pressed="true"] span { color: var(--paper); opacity: .7; }
+.grid { columns: 3 320px; column-gap: 22px; }
+.card { break-inside: avoid; margin-bottom: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; cursor: pointer; box-shadow: var(--shadow); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; display: block; width: 100%; text-align: left; padding: 0; font: inherit; color: inherit; }
+.card:hover { transform: translateY(-6px); }
+.card .media { overflow: hidden; background: var(--sunk); }
+.card img { display: block; width: 100%; height: auto; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.card:hover img { transform: scale(1.04); }
+.card .info { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
+.card .tag { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.card h3 { font-size: 1.45rem; line-height: 1.15; }
+.card p { color: var(--muted); font-size: .93rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.chip { font-size: .75rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--sunk); color: var(--muted); }
+.chip.live { background: var(--accent-soft); color: var(--accent); }
+.card.hide { display: none; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
+.reveal.in { opacity: 1; transform: none; }
+
+/* Services & process */
+.services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.service .ic { width: 46px; height: 46px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
+.service .ic svg { width: 22px; height: 22px; }
+.service h3 { font-size: 1.35rem; }
+.service p { color: var(--muted); font-size: .95rem; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; counter-reset: s; }
+.step { border-top: 2px solid var(--ink); padding-top: 18px; display: flex; flex-direction: column; gap: 8px; }
+.step::before { counter-increment: s; content: "0" counter(s); font-family: var(--font-display); font-size: 2.4rem; color: var(--accent); line-height: 1; }
+.step h3 { font-size: 1.3rem; }
+.step p { color: var(--muted); }
+@media (max-width: 900px) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); } .steps { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact { background: var(--ink); color: var(--paper); border-radius: 28px; padding: clamp(32px, 5vw, 64px); display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: 28px; align-items: center; }
+.contact h2 { font-size: clamp(2rem, 1.4rem + 2vw, 3rem); }
+.contact p { opacity: .75; margin-top: 10px; font-size: 1.05rem; }
+.contact .ctas .btn-primary { background: var(--accent); color: var(--on-accent); }
+.contact .btn-ghost { background: transparent; color: var(--paper); border-color: color-mix(in srgb, var(--paper) 30%, transparent); }
+@media (max-width: 780px) { .contact { grid-template-columns: 1fr; } }
+footer { padding-block: 36px 48px; color: var(--muted); font-size: .85rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+/* Lightbox */
+dialog { border: 0; padding: 0; background: transparent; max-width: min(1200px, 94vw); width: 100%; color: var(--ink); }
+dialog::backdrop { background: rgba(15, 12, 10, .78); backdrop-filter: blur(4px); }
+.lb { background: var(--surface); border-radius: 22px; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr); max-height: 90vh; }
+.lb .lb-media { background: var(--sunk); display: grid; place-items: center; padding: 24px; min-height: 0; }
+.lb .lb-media img { max-width: 100%; max-height: calc(90vh - 48px); border-radius: 10px; box-shadow: var(--shadow); }
+.lb .lb-info { padding: 30px 28px; display: flex; flex-direction: column; gap: 12px; overflow: auto; }
+.lb h3 { font-size: 2rem; line-height: 1.1; }
+.lb p { color: var(--muted); }
+.lb .nav-row { margin-top: auto; display: flex; gap: 8px; padding-top: 16px; }
+.lb .icon-btn { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; display: grid; place-items: center; font-size: 1.1rem; }
+.lb .close { margin-left: auto; }
+@media (max-width: 820px) { .lb { grid-template-columns: 1fr; overflow: auto; } .lb .lb-media img { max-height: 60vh; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top"><span class="brand-mark">S</span><span>Samah Elashry<small data-i18n="brand.sub">Design portfolio</small></span></a>
+    <nav class="nav">
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#process" data-i18n="nav.process">How I work</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="toggles">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button></div>
+      <button class="theme" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Design portfolio · French · Arabic · English</p>
+        <h1 data-i18n-html="hero.title">Visuals that make people <span class="hl">stop, read and book.</span></h1>
+        <p class="lead" data-i18n="hero.lead">Flyers, invitations, social media posts, dashboards and web interfaces for small businesses and families, designed in French, Arabic and English.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#work" data-i18n="hero.cta1">See the work</a>
+          <a class="btn btn-ghost" href="Samah-Elashry-Design-Portfolio.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-i18n="hero.cta2">Download the PDF</span></a>
+        </div>
+        <div class="stats">
+          <span class="stat"><b>12</b> <span data-i18n="stat.projects">projects</span></span>
+          <span class="stat"><b>3</b> <span data-i18n="stat.langs">languages</span></span>
+          <span class="stat" data-i18n="stat.kinds">Print · social · web · data</span>
+        </div>
+      </div>
+      <div class="stack" aria-hidden="true">
+        <figure class="s1"><img src="img/cafe-flyer.webp" alt=""></figure>
+        <figure class="s2"><img src="img/dinosaur-invitation.webp" alt=""></figure>
+        <figure class="s3"><img src="img/sales-dashboard.webp" alt=""></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow" data-i18n="work.eyebrow">Selected work</p><h2 data-i18n="work.title">Twelve projects, four kinds of work</h2></div>
+        <p class="note" data-i18n="work.note">Concept projects with fictional brands and sample content. Click a project to see it in full.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow" data-i18n="srv.eyebrow">Services</p><h2 data-i18n="srv.title">What I can make for you</h2></div></div>
+      <div class="services">
+        <div class="service reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg></div><h3 data-i18n="srv.1t">Print &amp; invitations</h3><p data-i18n="srv.1d">Flyers, invitations, menus and gift cards, ready to print or to send on WhatsApp.</p></div>
+        <div class="service reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></div><h3 data-i18n="srv.2t">Social media &amp; ads</h3><p data-i18n="srv.2d">Posts, stories and ads that match your brand and get the message across in a second.</p></div>
+        <div class="service reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div><h3 data-i18n="srv.3t">Dashboards &amp; budgets</h3><p data-i18n="srv.3d">Clear dashboards and budget sheets, backed by real finance and reporting experience with Excel and Power BI.</p></div>
+        <div class="service reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3 data-i18n="srv.4t">Websites &amp; AI chatbots</h3><p><span data-i18n="srv.4d">Websites, chatbots and WhatsApp assistants.</span> <a href="https://samahelashry.github.io/" data-i18n="srv.4l">See my developer portfolio</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow" data-i18n="pro.eyebrow">How I work</p><h2 data-i18n="pro.title">Simple, clear and in writing</h2></div></div>
+      <div class="steps">
+        <div class="step reveal"><h3 data-i18n="pro.1t">Your brief</h3><p data-i18n="pro.1d">You send your text, logo, colours and deadline. I ask the right questions in writing.</p></div>
+        <div class="step reveal"><h3 data-i18n="pro.2t">A first design</h3><p data-i18n="pro.2d">You get a first version to react to, then we refine it together.</p></div>
+        <div class="step reveal"><h3 data-i18n="pro.3t">Files ready to use</h3><p data-i18n="pro.3d">A print-ready PDF, images for social media, or an editable Canva template.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div><h2 data-i18n="ct.title">Have a project in mind?</h2><p data-i18n="ct.text">Tell me about it in a message. I reply in French, Arabic or English.</p></div>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/samah-elashry-700132207" target="_blank" rel="noopener" data-i18n="ct.btn1">Message me on LinkedIn</a>
+          <a class="btn btn-ghost" href="https://samahelashry.github.io/" data-i18n="ct.btn2">Developer portfolio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 Samah Elashry</span><span data-i18n="foot">All projects shown are concepts with fictional brands and sample content.</span></footer>
+
+<dialog id="lightbox" aria-label="Project">
+  <div class="lb">
+    <div class="lb-media"><img id="lb-img" alt=""></div>
+    <div class="lb-info">
+      <span class="eyebrow" id="lb-tag"></span>
+      <h3 id="lb-title"></h3>
+      <p id="lb-desc"></p>
+      <div class="chips" id="lb-chips"></div>
+      <a class="btn btn-primary" id="lb-demo" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:8px"></a>
+      <div class="nav-row">
+        <button class="icon-btn" id="lb-prev" type="button" aria-label="Previous">←</button>
+        <button class="icon-btn" id="lb-next" type="button" aria-label="Next">→</button>
+        <button class="icon-btn close" id="lb-close" type="button" aria-label="Close">✕</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const DEMO = "https://samahelashry.github.io/demos/";
+const PROJECTS = [
+  { id: "salon-website", cat: "web", langs: ["EN", "AR"], demo: DEMO + "lyla-beauty.html",
+    tag: { en: "Web · AI chatbot", fr: "Web · chatbot IA" },
+    title: { en: "Salon website & booking chatbot", fr: "Site de salon et chatbot de réservation" },
+    desc: { en: "Bilingual English and Arabic website for a Dubai beauty salon, with an assistant that suggests treatments and books them.", fr: "Site bilingue anglais-arabe pour un salon de beauté à Dubaï, avec un assistant qui conseille les soins et prend les rendez-vous." } },
+  { id: "sales-dashboard", cat: "data", langs: ["EN"],
+    tag: { en: "Data · dashboard", fr: "Data · tableau de bord" },
+    title: { en: "Sales dashboard", fr: "Tableau de bord des ventes" },
+    desc: { en: "Monthly view for an online skincare shop: key figures, revenue curve, sales channels, best sellers, goal and latest orders.", fr: "Vue mensuelle d'une boutique en ligne de soins : chiffres clés, courbe du chiffre d'affaires, canaux de vente, meilleures ventes, objectif et dernières commandes." } },
+  { id: "cafe-flyer", cat: "print", langs: ["EN", "AR"],
+    tag: { en: "Print · A4 flyer", fr: "Print · flyer A4" },
+    title: { en: "Café grand opening flyer", fr: "Flyer d'ouverture d'un café" },
+    desc: { en: "Bilingual English and Arabic flyer for a new coffee house in Dubai, with a warm oriental frame and a clear opening offer.", fr: "Flyer bilingue anglais-arabe pour un nouveau café à Dubaï, avec un cadre oriental chaleureux et une offre d'ouverture claire." } },
+  { id: "whatsapp-assistant", cat: "web", langs: ["EN"], demo: DEMO + "whatsapp-restaurant.html",
+    tag: { en: "Automation · WhatsApp", fr: "Automatisation · WhatsApp" },
+    title: { en: "WhatsApp booking assistant", fr: "Assistant de réservation WhatsApp" },
+    desc: { en: "A restaurant assistant that answers guests on WhatsApp, takes table bookings step by step and lists them for the team.", fr: "Un assistant de restaurant qui répond aux clients sur WhatsApp, prend les réservations étape par étape et les liste pour l'équipe." } },
+  { id: "fastfood-flyer", cat: "social", langs: ["FR"],
+    tag: { en: "Advertising · fast food", fr: "Publicité · fast-food" },
+    title: { en: "Fast-food menu ad", fr: "Pub menu fast-food" },
+    desc: { en: "Punchy street-food ad with a hero burger, a price burst and a clear menu offer, for print and social media.", fr: "Pub street-food percutante : un burger en vedette, une pastille prix et une offre menu claire, pour l'impression et les réseaux." } },
+  { id: "instagram-post", cat: "social", langs: ["EN"],
+    tag: { en: "Social media · Instagram", fr: "Réseaux sociaux · Instagram" },
+    title: { en: "Product launch post", fr: "Post de lancement produit" },
+    desc: { en: "Launch visual for a skincare serum: a minimal, premium look, a strong headline and a clear call to action.", fr: "Visuel de lancement d'un sérum : un style épuré et haut de gamme, un titre fort et un appel à l'action clair." } },
+  { id: "butterfly-invitation", cat: "print", langs: ["FR"],
+    tag: { en: "Invitation · kids", fr: "Invitation · enfants" },
+    title: { en: "Butterfly birthday invitation", fr: "Invitation d'anniversaire papillons" },
+    desc: { en: "Watercolour butterfly-garden invitation for a little girl's sixth birthday, easy to edit, print or send by message.", fr: "Invitation aquarelle « jardin des papillons » pour les 6 ans d'une petite fille, facile à modifier, à imprimer ou à envoyer par message." } },
+  { id: "dinosaur-invitation", cat: "print", langs: ["FR"],
+    tag: { en: "Invitation · kids", fr: "Invitation · enfants" },
+    title: { en: "Dinosaur birthday invitation", fr: "Invitation d'anniversaire dinosaures" },
+    desc: { en: "Bright, playful dinosaur-party invitation for a little boy's fifth birthday, with friendly cartoon characters.", fr: "Invitation colorée et joyeuse pour une fête dinosaures, pour les 5 ans d'un petit garçon." } },
+  { id: "budget-tracker", cat: "data", langs: ["FR"],
+    tag: { en: "Data · budget", fr: "Data · budget" },
+    title: { en: "Household budget tracker", fr: "Suivi du budget du foyer" },
+    desc: { en: "Planned vs. actual spending by category, colour-coded gaps, where the money goes and progress on savings goals.", fr: "Dépenses prévues et réelles par catégorie, écarts en couleur, répartition des dépenses et objectifs d'épargne." } },
+  { id: "quote-generator", cat: "web", langs: ["EN", "FR"], demo: DEMO + "quote-generator.html",
+    tag: { en: "Automation · quotes", fr: "Automatisation · devis" },
+    title: { en: "Renovation quote generator", fr: "Générateur de devis rénovation" },
+    desc: { en: "Pick a job, adjust quantities and get a clean quote with discount, VAT and deposit calculated automatically.", fr: "On choisit un chantier, on ajuste les quantités, et le devis calcule seul la remise, la TVA et l'acompte." } },
+  { id: "eid-invitation", cat: "print", langs: ["FR", "AR"],
+    tag: { en: "Invitation · Eid", fr: "Invitation · Aïd" },
+    title: { en: "Eid celebration invitation", fr: "Invitation de l'Aïd" },
+    desc: { en: "Modern navy and gold invitation, bilingual French and Arabic, with elegant arches and fine geometric details.", fr: "Invitation moderne bleu nuit et or, bilingue français-arabe, avec des arches élégantes et de fins motifs géométriques." } },
+  { id: "spa-gift-card", cat: "print", langs: ["FR"],
+    tag: { en: "Print · gift card", fr: "Print · carte cadeau" },
+    title: { en: "Spa gift card", fr: "Carte cadeau spa" },
+    desc: { en: "Elegant gift voucher for a hammam and spa, with fill-in fields, a card number and a validity line.", fr: "Bon cadeau élégant pour un hammam et spa, avec champs à remplir, numéro de carte et durée de validité." } },
+];
+const CATS = [["all", { en: "All", fr: "Tout" }], ["print", { en: "Print & invitations", fr: "Print & invitations" }], ["social", { en: "Social & ads", fr: "Réseaux & pub" }], ["web", { en: "Web & AI", fr: "Web & IA" }], ["data", { en: "Data", fr: "Data" }]];
+const LANGNAME = { EN: { en: "English", fr: "Anglais" }, FR: { en: "French", fr: "Français" }, AR: { en: "Arabic", fr: "Arabe" } };
+const T = {
+  en: {},
+  fr: {
+    "brand.sub": "Portfolio design", "nav.work": "Réalisations", "nav.services": "Services", "nav.process": "Méthode", "nav.contact": "Contact",
+    "hero.eyebrow": "Portfolio design · français · arabe · anglais",
+    "hero.title": "Des visuels qui donnent envie de <span class=\"hl\">s'arrêter, lire et réserver.</span>",
+    "hero.lead": "Flyers, invitations, posts pour les réseaux sociaux, tableaux de bord et interfaces web pour les petites entreprises et les familles, en français, en arabe et en anglais.",
+    "hero.cta1": "Voir les réalisations", "hero.cta2": "Télécharger le PDF",
+    "stat.projects": "projets", "stat.langs": "langues", "stat.kinds": "Print · réseaux · web · data",
+    "work.eyebrow": "Sélection", "work.title": "Douze projets, quatre savoir-faire",
+    "work.note": "Projets conceptuels : marques fictives et contenus d'exemple. Cliquez sur un projet pour le voir en grand.",
+    "srv.eyebrow": "Services", "srv.title": "Ce que je peux créer pour vous",
+    "srv.1t": "Print & invitations", "srv.1d": "Flyers, invitations, menus et cartes cadeaux, prêts à imprimer ou à envoyer sur WhatsApp.",
+    "srv.2t": "Réseaux sociaux & pub", "srv.2d": "Posts, stories et pubs à l'image de votre marque, qui font passer le message en une seconde.",
+    "srv.3t": "Tableaux de bord & budgets", "srv.3d": "Tableaux de bord et budgets clairs, appuyés sur une vraie expérience en contrôle de gestion avec Excel et Power BI.",
+    "srv.4t": "Sites & chatbots IA", "srv.4d": "Sites, chatbots et assistants WhatsApp.", "srv.4l": "Voir mon portfolio de développeuse",
+    "pro.eyebrow": "Méthode", "pro.title": "Simple, clair et par écrit",
+    "pro.1t": "Votre brief", "pro.1d": "Vous m'envoyez vos textes, logo, couleurs et délai. Je pose les bonnes questions par écrit.",
+    "pro.2t": "Une première proposition", "pro.2d": "Vous recevez une première version, puis on l'ajuste ensemble.",
+    "pro.3t": "Des fichiers prêts", "pro.3d": "Un PDF prêt à imprimer, des images pour les réseaux ou un modèle Canva modifiable.",
+    "ct.title": "Un projet en tête ?", "ct.text": "Parlez-m'en dans un message. Je réponds en français, en arabe ou en anglais.",
+    "ct.btn1": "M'écrire sur LinkedIn", "ct.btn2": "Portfolio développeuse",
+    "foot": "Tous les projets présentés sont conceptuels : marques fictives et contenus d'exemple.",
+    "ui.demo": "Voir la démo", "ui.prev": "Précédent", "ui.next": "Suivant", "ui.close": "Fermer"
+  }
+};
+const UI_EN = { "ui.demo": "Try the live demo", "ui.prev": "Previous", "ui.next": "Next", "ui.close": "Close" };
+let lang = "en", filter = "all", current = 0;
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+document.querySelectorAll("[data-i18n],[data-i18n-html]").forEach(el => { T.en[el.dataset.i18n || el.dataset.i18nHtml] = el.dataset.i18nHtml ? el.innerHTML : el.textContent; });
+Object.assign(T.en, UI_EN);
+const t = k => (T[lang] && T[lang][k]) || T.en[k] || k;
+
+const grid = document.getElementById("grid"), filters = document.querySelector(".filters");
+function chips(p) { return p.langs.map(l => `<span class="chip">${LANGNAME[l][lang]}</span>`).join("") + (p.demo ? `<span class="chip live">${lang === "fr" ? "Démo en ligne" : "Live demo"}</span>` : ""); }
+function renderGrid() {
+  grid.innerHTML = PROJECTS.map((p, i) => `<button class="card reveal${filter !== "all" && p.cat !== filter ? " hide" : ""}" data-i="${i}" type="button">
+    <div class="media"><img src="img/${p.id}.webp" alt="${p.title[lang]}" loading="lazy"></div>
+    <div class="info"><span class="tag">${p.tag[lang]}</span><h3>${p.title[lang]}</h3><p>${p.desc[lang]}</p><div class="chips">${chips(p)}</div></div></button>`).join("");
+  grid.querySelectorAll(".card").forEach(c => c.addEventListener("click", () => openLb(+c.dataset.i)));
+  observe(grid.querySelectorAll(".reveal"));
+}
+function renderFilters() {
+  filters.innerHTML = CATS.map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${k === filter}">${n[lang]} <span>${k === "all" ? PROJECTS.length : PROJECTS.filter(p => p.cat === k).length}</span></button>`).join("");
+  filters.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { filter = b.dataset.f; renderFilters(); renderGrid(); }));
+}
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 }) : null;
+function observe(els) { els.forEach((el, k) => { if (!io) { el.classList.add("in"); return; } el.style.transitionDelay = (k % 3) * 80 + "ms"; io.observe(el); }); }
+
+const lb = document.getElementById("lightbox");
+function visible() { return PROJECTS.map((p, i) => i).filter(i => filter === "all" || PROJECTS[i].cat === filter); }
+function fillLb() {
+  const p = PROJECTS[current];
+  document.getElementById("lb-img").src = `img/${p.id}.webp`;
+  document.getElementById("lb-img").alt = p.title[lang];
+  document.getElementById("lb-tag").textContent = p.tag[lang];
+  document.getElementById("lb-title").textContent = p.title[lang];
+  document.getElementById("lb-desc").textContent = p.desc[lang];
+  document.getElementById("lb-chips").innerHTML = chips(p);
+  const d = document.getElementById("lb-demo");
+  if (p.demo) { d.href = p.demo; d.textContent = t("ui.demo"); d.style.display = ""; } else d.style.display = "none";
+  document.getElementById("lb-prev").ariaLabel = t("ui.prev"); document.getElementById("lb-next").ariaLabel = t("ui.next"); document.getElementById("lb-close").ariaLabel = t("ui.close");
+}
+function openLb(i) { current = i; fillLb(); if (typeof lb.showModal === "function") lb.showModal(); else lb.setAttribute("open", ""); }
+function step(dir) { const v = visible(), k = v.indexOf(current); current = v[(k + dir + v.length) % v.length]; fillLb(); }
+document.getElementById("lb-prev").onclick = () => step(-1);
+document.getElementById("lb-next").onclick = () => step(1);
+document.getElementById("lb-close").onclick = () => lb.close();
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+document.addEventListener("keydown", e => { if (!lb.open) return; if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+
+function setLang(l) {
+  lang = l; document.documentElement.lang = l; store.set("design-lang", l);
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
+  document.querySelectorAll("[data-i18n-html]").forEach(el => el.innerHTML = t(el.dataset.i18nHtml));
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  renderFilters(); renderGrid(); if (lb.open) fillLb();
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+function setTheme(th) { document.documentElement.dataset.theme = th; store.set("design-theme", th); }
+document.querySelector(".theme").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+
+const savedTheme = store.get("design-theme");
+setTheme(savedTheme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+const savedLang = store.get("design-lang");
+setLang(savedLang || ((navigator.language || "").toLowerCase().startsWith("fr") ? "fr" : "en"));
+observe(document.querySelectorAll(".service.reveal, .step.reveal, .contact.reveal"));
+
+// gentle parallax on the hero stack
+const stack = document.querySelector(".stack");
+if (stack && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  window.addEventListener("pointermove", e => {
+    const x = (e.clientX / innerWidth - .5), y = (e.clientY / innerHeight - .5);
+    stack.style.transform = `translate(${x * -14}px, ${y * -10}px)`;
+  });
+}
+</script>
+</body>
+</html>
